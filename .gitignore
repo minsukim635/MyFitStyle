@@ -1,1 +1,13 @@
 .env
+build/
+*.class
+*.bak
+*.tmp
+sources.txt
+
+closet.txt
+custom_clothes.txt
+user_profile.txt
+user_preferences.properties
+
+catalog_images/user_added/
